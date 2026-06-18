@@ -12,18 +12,26 @@ function Navbar() {
             </h2>
 
             <ul className="flex gap-10 text-white/80">
-                <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-0 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
-                    Home
-                </li>
-                <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
-                    About
-                </li>
-                <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
-                    Include
-                </li>
-                <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
-                    Contact
-                </li>
+                <a href="#home">
+                    <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-0 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
+                        Home
+                    </li>
+                </a>
+                <a href="#about">
+                    <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
+                        About
+                    </li>
+                </a>
+                <a href="#include">
+                    <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
+                        Include
+                    </li>
+                </a>
+                <a href="#contact">
+                    <li className="relative cursor-pointer after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full">
+                        Contact
+                    </li>
+                </a>
             </ul>
 
             <button className="px-5 py-1.5 outline-none border border-white text-white rounded-full hover:bg-white hover:text-black transition duration-300">

@@ -2,6 +2,10 @@ import { useState } from 'react'
 import './index.css'
 import Navbar from './components/Navbar'
 import Homepage from './components/Homepage'
+import About from './components/About'
+import Include from './components/Include'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
 function App() {
   return (
@@ -12,11 +16,16 @@ function App() {
       </div>
 
       <div className="aboutpage">
-        {/* About Content */}
+        <About/>
       </div>
 
-      <div className="yoshidapage">
-        {/* Yoshida Content */}
+      <div className="toripage">
+        <Include/>
+        <Contact/>
+      </div>
+
+      <div className="footer-bg">
+        <Footer/>
       </div>
     </>
   )

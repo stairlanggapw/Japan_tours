@@ -36,7 +36,7 @@ function Homepage() {
   ];
 
   return (
-    <section className="relative min-h-screen px-16 pt-20">
+    <section className="relative min-h-screen px-16 pt-20" id="home">
       <div>
         <h1 className="hero-title text-white/70 font-bold text-[10rem] leading-none">
           JAPAN
@@ -66,7 +66,7 @@ function Homepage() {
           {destinations.map((item, index) => (
             <div
                 key={index}
-                className="w-40 h-65 rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md flex flex-col justify-end p-4 hover:-translate-y-2 transition duration-300 relative overflow-hidden"
+                className="cursor-cell w-40 h-60 rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md flex flex-col justify-end p-4 hover:-translate-y-2 transition duration-300 relative overflow-hidden border-none"
             >
                 <img
                 src={item.image}
@@ -89,7 +89,7 @@ function Homepage() {
             ))}
         </div>
 
-        <button className="bg-white translate-x-38 text-black px-10 py-4 cursor-pointer font-semibold hover:-translate-y-1.5 hover:bg-gray-200 transition">
+        <button className="bg-white transition-color text-black px-10 py-4 cursor-pointer font-semibold hover:-translate-y-1 hover:bg-gray-200 transition">
           Book →
         </button>
       </div>
